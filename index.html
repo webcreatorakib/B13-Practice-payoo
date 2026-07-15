@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Tailwind and DaisyUi -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+</head>
+
+<body class="bg-[#F4F5F7]">
+    <section>
+        <div class="flex flex-col items-center relative justify-center h-[100vh]">
+            <div
+                class="bg-[url('./assets/img/bg.png')] mb-[-10px] flex items-center justify-center bg-cover h-[130px] w-[280px]">
+                <img src="assets/img/Group.png">
+            </div>
+            <form>
+                <fieldset class="fieldset top-1/2 bg-white rounded-4xl w-xs border p-8">
+                    <div class="mb-4">
+                        <label class="number text-base font-bold">Mobile Number</label>
+                        <input type="tel" id="phone" name='phone'
+                            class="mt-4 w-full rounded-full bg-[#F4F5F7] text-base p-4"
+                            placeholder="Enter your number" />
+                    </div>
+                    <div>
+                        <label class="number text-base font-bold">4 Digit Pin</label>
+                        <input type="password" id="password" class="mt-4 w-full rounded-full bg-[#F4F5F7] text-base p-4"
+                            placeholder="Enter 4 Digit Pin" />
+                    </div>
+                    <button id="formButton" type="button" class="btn mt-4 text-white rounded-full text-base p-6 bg-blue-600">Login</button>
+                </fieldset>
+            </form>
+        </div>
+    </section>
+    <script src="assets/js/index.js"></script>
+</body>
+
+</html>
